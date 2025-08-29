@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toyota Production System (TPS) — Guida Professionale</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --brand:#c1121f; --brand-dark:#6a040f; --ink:#1f2937; --muted:#6b7280; --bg:#f5f7fa;
+    }
+    body{ background:var(--bg); font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif; color:var(--ink); }
+    .navbar{ backdrop-filter: blur(6px); }
+    header.hero{
+      position:relative; color:white; padding:7rem 1rem; text-align:center;
+      background: linear-gradient(135deg, rgba(193,18,31,.96), rgba(106,4,15,.96)),
+                  url('https://commons.wikimedia.org/wiki/Special:FilePath/Toyota%20Plant%20Ohira%20Sendai.jpg?width=1600') center/cover no-repeat;
+      border-bottom-left-radius:2rem; border-bottom-right-radius:2rem;
+      box-shadow: 0 8px 30px rgba(0,0,0,.25);
+    }
+    header.hero h1{ font-weight:800; font-size: clamp(2rem, 4vw, 3rem); }
+    header.hero p{ opacity:.95; max-width: 820px; margin: .75rem auto 0; }
+
+    section{ padding: 4rem 0; }
+    h2.section-title{ font-weight:800; text-align:center; margin-bottom:2rem; }
+
+    .cardx{
+      background:#fff; border:0; border-radius:1.25rem; padding:1.5rem; height:100%;
+      box-shadow: 0 6px 18px rgba(0,0,0,.08); transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .cardx:hover{ transform: translateY(-6px); box-shadow: 0 12px 28px rgba(0,0,0,.12); }
+    .thumb{ width:100%; height:160px; object-fit:cover; border-radius: .85rem; margin-bottom:1rem; }
+    .logo{ height:42px; width:auto; filter: contrast(110%); }
+    .bg-alt{ background:#eef1f5; }
+    .kicker{ color: var(--brand); font-weight:700; letter-spacing:.04em; text-transform:uppercase; font-size:.8rem; }
+    footer{ background:#111; color:#fff; padding:2rem 1rem; border-top-left-radius:1rem; border-top-right-radius:1rem; }
+    .icon-note{ font-size:.85rem; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-white sticky-top border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">TPS</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#caratteristiche">Caratteristiche</a></li>
+          <li class="nav-item"><a class="nav-link" href="#confronto">Confronto</a></li>
+          <li class="nav-item"><a class="nav-link" href="#aziende">Aziende</a></li>
+          <li class="nav-item"><a class="nav-link" href="#approfondimenti">Approfondimenti</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <span class="kicker">Toyota Production System</span>
+      <h1>Lean Thinking: eliminare sprechi, creare valore, migliorare ogni giorno</h1>
+      <p>Il TPS è un sistema socio‑tecnico nato in Toyota che ha ispirato la <em>Lean Production</em>. Qui trovi principi chiave (Pull, Muda, JIT, Jidoka, Kaizen), confronto con Taylorismo/Fordismo e casi reali.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="caratteristiche">
+      <h2 class="section-title">Caratteristiche principali</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <article class="cardx h-100">
+            <img class="thumb" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Abstract_Kanban_Board.svg?width=800" alt="Esempio di Kanban board (sistema Pull)"/>
+            <h5 class="mb-1">Pull (Kanban)</h5>
+            <p class="mb-2">La produzione è <strong>trainata dalla domanda</strong>: ogni fase rifornisce la successiva solo quando riceve un segnale (kanban). Riduce scorte, lead time e sovrapproduzione.</p>
+            <ul class="small text-muted ps-3">
+              <li>Strumenti: Kanban, Heijunka (livellamento), Takt time.</li>
+              <li>Benefici: flusso più regolare, minore capitale immobilizzato.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="cardx h-100">
+            <img class="thumb" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Different%20kinds%20of%20waste%20in%20lean%20manufacturing.png?width=1000" alt="Le sette categorie di spreco (Muda)"/>
+            <h5 class="mb-1">Muda (Sprechi)</h5>
+            <p class="mb-2">Individua ed elimina gli <strong>sprechi che non creano valore</strong> per il cliente. Classicamente: sovrapproduzione, attese, trasporti, processi inutili, scorte, movimenti, difetti (+ talento non utilizzato).</p>
+            <p class="icon-note">Collegato a <em>Mura</em> (irregolarità) e <em>Muri</em> (sovraccarico).</p>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="cardx h-100">
+            <img class="thumb" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/HeijunkaBox.svg?width=900" alt="Schema di Heijunka box per il livellamento"/>
+            <h5 class="mb-1">Just In Time (JIT)</h5>
+            <p class="mb-2">Produrre <strong>solo ciò che serve, quando serve, nella quantità richiesta</strong>. Si basa su takt time, flusso continuo, cambio rapido (SMED) e forniture sincronizzate.</p>
+            <ul class="small text-muted ps-3">
+              <li>Obiettivo: lead time minimo, scorte ridotte, puntualità.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-6">
+          <article class="cardx h-100">
+            <img class="thumb" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Andon-Board%20in%20einem%20Produktionswerk.png?width=1200" alt="Esempio di Andon board (Jidoka)"/>
+            <h5 class="mb-1">Jidoka (Qualità alla fonte)</h5>
+            <p class="mb-2"><strong>Autonomazione con un tocco umano</strong>: fermare il processo quando si rileva un'anomalia (andon), risolvere la causa radice e prevenire la ricorrenza. La qualità non si ispeziona alla fine, si costruisce nel processo.</p>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-6">
+          <article class="cardx h-100">
+            <img class="thumb" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Kaizen-2.svg?width=900" alt="Icona del Kaizen"/>
+            <h5 class="mb-1">Kaizen (Miglioramento continuo)</h5>
+            <p class="mb-2">Coinvolgimento di <strong>tutte le persone</strong> nel miglioramento quotidiano (PDCA), supportato da standard di lavoro, 5S e problem solving A3. Piccoli passi, grande impatto nel tempo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="confronto" class="bg-alt">
+      <h2 class="section-title">Confronto: Taylorismo, Fordismo e TPS</h2>
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <article class="cardx h-100">
+            <img class="thumb" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_Winslow_Taylor_crop.jpg?width=800" alt="Ritratto di Frederick Winslow Taylor"/>
+            <h5 class="mb-1">Taylorismo (Scientific Management)</h5>
+            <p class="mb-2">Ottimizzazione scientifica del singolo compito tramite <em>time & motion study</em>, forte separazione tra pianificazione ed esecuzione. Efficienza elevata ma bassa flessibilità e scarso empowerment.</p>
+          </article>
+        </div>
+        <div class="col-lg-4">
+          <article class="cardx h-100">
+            <img class="thumb" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Ford_assembly_line_-_1913_(restored).jpg?width=1200" alt="Linea di montaggio Ford (1913)"/>
+            <h5 class="mb-1">Fordismo</h5>
+            <p class="mb-2">Produzione di massa tramite catena di montaggio, standardizzazione spinta e alti volumi. Costi unitari bassi ma varietà limitata e rischio di sovrapproduzione.</p>
+          </article>
+        </div>
+        <div class="col-lg-4">
+          <article class="cardx h-100">
+            <img class="thumb" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Lean_manufactory_house.png?width=900" alt="Schema della casa del Lean/TPS"/>
+            <h5 class="mb-1">TPS / Lean</h5>
+            <p class="mb-2">Sistema <strong>pull</strong>, flusso, qualità alla fonte e miglioramento continuo. Mira a creare valore per il cliente con il minimo spreco, coinvolgendo le persone e i fornitori.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="aziende">
+      <h2 class="section-title">Aziende che hanno applicato i metodi</h2>
+      <div class="row g-4 align-items-stretch">
+        <div class="col-6 col-md-3">
+          <div class="cardx text-center">
+            <img class="logo" alt="Logo Toyota" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_logo.svg?width=220"/>
+            <p class="small mt-2 mb-0">Origine del TPS; kanban, jidoka, heijunka.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="cardx text-center">
+            <img class="logo" alt="Logo Ford" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Ford_Motor_Company_Logo.svg?width=260"/>
+            <p class="small mt-2 mb-0">Fordismo e catena di montaggio; oggi adotta principi Lean.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="cardx text-center">
+            <img class="logo" alt="Logo General Motors" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/General_Motors_(2021).svg?width=260"/>
+            <p class="small mt-2 mb-0">Integrazione di pratiche Lean e produzione snella nelle fabbriche.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="cardx text-center">
+            <img class="logo" alt="Logo Intel" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Intel_logo_(2006-2020).svg?width=260"/>
+            <p class="small mt-2 mb-0">JIT e miglioramento continuo nei processi high‑tech.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="cardx text-center">
+            <img class="logo" alt="Logo Nike" loading="lazy" referrerpolicy="no-referrer"
+                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg?width=240"/>
+            <p class="small mt-2 mb-0">Supply chain snella e riduzione degli sprechi.</p>
+          </div>
+        </div>
+      </div>
+      <p class="icon-note mt-3">I loghi e le immagini sono incorporati da Wikimedia Commons e possono essere soggetti ai rispettivi diritti e licenze.</p>
+    </section>
+
+    <section id="approfondimenti" class="bg-alt">
+      <h2 class="section-title">Approfondimenti rapidi</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="cardx h-100">
+            <h6 class="kicker">Strumenti Lean utili</h6>
+            <ul class="mb-0">
+              <li><strong>5S</strong>: ordine e standardizzazione dell'area di lavoro.</li>
+              <li><strong>VSM (Value Stream Mapping)</strong>: mappa il flusso materiali/informazioni per individuare colli di bottiglia.</li>
+              <li><strong>SMED</strong>: riduce drasticamente i tempi di cambio formato.</li>
+              <li><strong>TPM/OEE</strong>: manutenzione produttiva totale e misura dell'efficienza impianto.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="cardx h-100">
+            <h6 class="kicker">Indicatori chiave</h6>
+            <ul class="mb-0">
+              <li><strong>Lead time</strong> e <strong>Throughput</strong> del flusso.</li>
+              <li><strong>First Pass Yield</strong> e tasso difettosità (PPM).</li>
+              <li><strong>Giro scorte</strong> (Inventory turns) e livello WIP.</li>
+              <li><strong>Takt time</strong> vs. tempo ciclo.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-5">
+    <div class="container text-center">
+      <p class="mb-1">&copy; 2025 — Toyota Production System | Sito informativo</p>
+      <small class="text-secondary">Creato per finalità educative. Fonti immagini: Wikimedia Commons.</small>
+    </div>
+  </footer>
+
+  <div style="font-family: 'Great Vibes', cursive; font-size: 1.8rem; color: var(--brand-dark); opacity: 0.9; text-align: right; margin-top: 2rem; padding-right: 2rem; letter-spacing: 0.05em; text-shadow: 1px 1px 2px rgba(0,0,0,0.1);">
+    Grivetto Loris
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
